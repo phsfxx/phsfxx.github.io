@@ -1,0 +1,7 @@
+.about-section{background:#0d151e}
+.about-layout{display:grid;grid-template-columns:115px minmax(0,1.1fr) minmax(270px,.8fr);gap:clamp(25px,3.5vw,60px);align-items:start}
+.about-layout .section-index{margin:12px 0 0}
+.about-heading h2{margin:0}
+.about-text{padding-top:7px}
+.about-text p{margin-bottom:15px;color:var(--muted);font-size:1rem}
+.about-text strong{color:#e9f4f2;font-weight:600}

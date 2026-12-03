@@ -1,0 +1,11 @@
+@import './styles/foundation.css';
+@import './styles/header.css';
+@import './styles/hero.css';
+@import './styles/about.css';
+@import './styles/companies.css';
+@import './styles/experience.css';
+@import './styles/projects.css';
+@import './styles/education.css';
+@import './styles/contact.css';
+@import './styles/footer.css';
+@import './styles/responsive.css';

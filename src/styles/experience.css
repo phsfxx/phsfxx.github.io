@@ -1,0 +1,11 @@
+.experience-section { background: #0b1015; border-top: 1px solid var(--line); }
+.experience-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 9vw, 9rem); }
+.experience-layout .section-index { margin-bottom: 1.5rem; }
+.experience-intro { max-width: 480px; margin: 1.7rem 0 1.4rem; color: var(--muted); line-height: 1.8; }
+.experience-list { border-top: 1px solid var(--line); }
+.experience-list article { padding-block: 1.6rem; border-bottom: 1px solid var(--line); }
+.experience-list article > p:first-child { margin-bottom: .7rem; color: var(--accent); font: 700 .62rem var(--heading); letter-spacing: .16em; }
+.experience-list h3 { margin-bottom: .2rem; font: 600 1.38rem var(--heading); letter-spacing: -.04em; }
+.experience-list span { display: block; margin-bottom: 1rem; color: #80928e; font-size: .85rem; }
+.experience-list article > p:last-child { max-width: 500px; margin-bottom: 0; color: var(--muted); line-height: 1.75; }
+

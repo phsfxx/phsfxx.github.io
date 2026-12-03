@@ -1,0 +1,15 @@
+.site-header{position:fixed;z-index:30;inset:0 auto 0 0;width:244px;background:#0c141d;border-right:1px solid var(--line)}
+.site-header .container{height:100%;padding:32px 18px;display:flex;flex-direction:column}
+.wordmark{display:flex;align-items:center;gap:11px;color:#eaf4f4;font:600 .8rem/1.25 var(--heading);letter-spacing:-.02em}
+.site-header .wordmark{padding:0 10px 30px;border-bottom:1px solid var(--line)}
+.wordmark img{flex:none;border-radius:9px;box-shadow:0 5px 25px #48e6c638}
+.wordmark span{max-width:145px}
+.primary-navigation{display:grid;gap:4px;padding-top:30px}
+.primary-navigation a{position:relative;display:flex;align-items:center;min-height:46px;padding:0 14px;border-radius:9px;color:#a6b6bd;font:500 .89rem var(--heading);transition:background .2s,color .2s,transform .2s}
+.primary-navigation a::before{content:'';width:5px;height:5px;margin-right:13px;border:1px solid #638078;transform:rotate(45deg);transition:background .2s,border-color .2s}
+.primary-navigation a:hover{background:#1a2a33;color:#fff;transform:translateX(3px)}
+.primary-navigation a[aria-current]{background:#18352f;color:var(--accent)}
+.primary-navigation a[aria-current]::before{background:var(--accent);border-color:var(--accent);box-shadow:0 0 12px var(--accent)}
+.header-foot{display:grid;gap:6px;margin-top:auto;padding:20px 12px 0;border-top:1px solid var(--line);font:600 .65rem var(--heading);letter-spacing:.12em;color:#88a19f}
+.header-foot small{font-size:.62rem;letter-spacing:.06em;color:var(--accent)}
+.menu-button{display:none}

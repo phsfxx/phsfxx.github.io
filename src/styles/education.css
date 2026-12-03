@@ -1,0 +1,6 @@
+.education-section { background: #0d151a; border-top: 1px solid var(--line); }
+.education-layout { display: grid; grid-template-columns: 140px minmax(0,1.3fr) minmax(220px,.75fr); gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+.education-tag { margin-bottom: 1.3rem; color: #7f928c; }
+.education-layout .inline-link { margin-top: 1.7rem; }
+.education-layout > p:last-child { margin-bottom: .35rem; color: var(--muted); line-height: 1.8; }
+

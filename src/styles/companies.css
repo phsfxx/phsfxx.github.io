@@ -1,0 +1,21 @@
+.businesses-section{background:#0a1119}
+.company-switcher{display:flex;gap:8px;margin-bottom:14px}
+.company-switcher button{min-width:156px;padding:12px 18px;background:#111c26;color:#9bb1b8;border:1px solid var(--line);border-radius:8px;font:600 .87rem var(--heading);transition:background .25s,color .25s,border-color .25s,transform .25s}
+.company-switcher button:hover{color:#fff;transform:translateY(-2px)}
+.company-switcher button[aria-pressed=true]{color:#09151a;background:var(--accent);border-color:var(--accent)}
+.company-panel{display:grid;grid-template-columns:1.08fr .92fr;min-height:390px;overflow:hidden;background:#121f29;border:1px solid #36515a;border-radius:12px;animation:panel-enter .35s ease both}
+.company-visual{position:relative;min-height:390px;overflow:hidden;background:#1a2b30}
+.company-visual img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.company-panel:hover .company-visual img{transform:scale(1.045)}
+.company-visual::after{content:'';position:absolute;inset:auto 0 0;height:35%;background:linear-gradient(transparent,#0b181e55);pointer-events:none}
+.company-visual-aurelabs{display:grid;place-items:center;background:radial-gradient(circle at 70% 20%,#144b57,transparent 45%),#0b1822}
+.company-visual-aurelabs::before{content:'';position:absolute;width:260px;height:260px;border:1px solid #75dce44d;border-radius:50%;box-shadow:0 0 0 55px #57aeb719,0 0 0 110px #57aeb70b;animation:orbit-breathe 8s ease-in-out infinite}
+.aure-word{position:relative;z-index:1;font:600 clamp(3.5rem,5vw,6rem) var(--heading);letter-spacing:-.07em;color:#fff}
+.aure-word span{font-weight:400}.aure-word i{font-style:normal;color:#76e5dc}
+.company-details{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(25px,4vw,55px)}
+.company-mark{width:auto;max-width:180px;height:50px;object-fit:contain;object-position:left center;margin-bottom:auto}
+.aurelabs-mark{height:42px}
+.company-category{margin:26px 0 5px;font-size:.66rem}
+.company-details h3{margin:0 0 6px;font-size:clamp(1.9rem,3vw,3rem);line-height:1.1}
+.company-role{margin-bottom:14px;color:#d0dfdf;font:500 .9rem var(--heading)}
+.company-description{max-width:430px;margin-bottom:18px;color:var(--muted);font-size:.94rem}

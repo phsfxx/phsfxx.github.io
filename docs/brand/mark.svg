@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title">
+  <title id="title">Marca PF de Pedro Fonseca</title>
+  <rect width="100" height="100" rx="15" fill="#080d14"/>
+  <path d="M23 74V27h20c12 0 18 6 18 16s-6 16-18 16H23M67 74V27h17M67 50h15" fill="none" stroke="#edf5f5" stroke-width="7" stroke-linecap="square" stroke-linejoin="miter"/>
+  <rect x="80" y="70" width="7" height="7" fill="#8ef1d4"/>
+</svg>

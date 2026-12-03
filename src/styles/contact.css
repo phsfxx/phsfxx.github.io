@@ -1,0 +1,10 @@
+.contact-section { background: #101b20; border-top: 1px solid var(--line); }
+.contact-section .section-index { margin-bottom: 2rem; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 9vw, 9rem); }
+.contact-layout > div:first-child p { max-width: 350px; margin-top: 1.5rem; color: var(--muted); line-height: 1.8; }
+.contact-list { border-top: 1px solid var(--line); }
+.contact-list a { display: grid; grid-template-columns: 98px minmax(0,1fr); gap: 1rem; align-items: center; min-height: 77px; border-bottom: 1px solid var(--line); transition: padding .2s ease, color .2s ease; }
+.contact-list a:hover { padding-left: .5rem; color: var(--accent); }
+.contact-list span { color: #7f918c; font: 700 .64rem var(--heading); letter-spacing: .15em; }
+.contact-list strong { overflow-wrap: anywhere; font: 600 .86rem var(--heading); }
+
